@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poipoilog — 技术支持 / Support</title>
+  <style>
+    :root {
+      --canvas: #F7F2E6;
+      --surface: #FCF8EE;
+      --ink: #2C2721;
+      --ink-muted: #6C6459;
+      --olive: #575C1F;
+      --terracotta: #C85A32;
+      --border: #E5DEC9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-family: Georgia, "Songti SC", serif;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    nav a {
+      color: var(--olive);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      margin-left: 16px;
+    }
+    nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 6px;
+    }
+    p, li { color: var(--ink-muted); font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 8px; }
+    .btn {
+      display: inline-block;
+      background: var(--terracotta);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      margin-top: 8px;
+      margin-right: 10px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--olive);
+      border: 1px solid var(--olive);
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 class="brand">Poipoilog</h1>
+      <nav>
+        <a href="./index.html">技术支持 / Support</a>
+        <a href="./privacy.html">隐私政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <div class="eyebrow">中文 · 技术支持</div>
+      <h2>温暖的纯本地宠物生活手账</h2>
+      <p>Poipoilog 是一款献给爱宠家庭的纯本地宠物生活日记与拍立得回忆整理工具，支持六类记录（图文、支出、好物、体重、食谱、病例）、时间轴日/月浏览与按月排布的拍立得墙导出。</p>
+      <ul>
+        <li><strong>数据存储在哪里？</strong> Poipoilog 1.0 为 100% 本地离线应用，不联网、无需账号登录，所有记录与照片均仅保存在你的设备本地。</li>
+        <li><strong>误删记录如何找回？</strong> 前往 App 内「我的 → 数据管理 → 最近删除」，已删除记录会保留 30 天，可随时一键恢复。</li>
+        <li><strong>如何导出拍立得图片？</strong> 进入「工坊 → 拍立得墙」，双指缩放或点击右上角菜单切换密度，点击照片后即可编辑配文与纸面样式，并保存到系统相册。</li>
+        <li><strong>如何切换语言与单位？</strong> 前往「我的 → 语言」或「我的 → 日期与单位」，可随时在简体中文 / English、货币及体重单位（kg / lb）间切换。</li>
+      </ul>
+      <p style="margin-top: 16px;">遇到任何问题或功能建议，欢迎通过邮件或 GitHub Issues 联系我们：</p>
+      <a class="btn" href="mailto:920038773@qq.com?subject=Poipoilog%20Support">邮件联系 920038773@qq.com</a>
+      <a class="btn secondary" href="https://github.com/ruifeng-jiang/poipoilog-site/issues">提交反馈 (GitHub Issues)</a>
+    </section>
+
+    <section class="card">
+      <div class="eyebrow">English · Support</div>
+      <h2>A Warm, Offline-First Pet Journal</h2>
+      <p>Poipoilog is a private, local-only pet life journal for iPhone. Capture photos, spending, favorite products, weight trends, recipes, and medical notes, browse them by day or month, and turn pet photos into a monthly Polaroid Wall.</p>
+      <ul>
+        <li><strong>Where is my data stored?</strong> Poipoilog 1.0 operates 100% locally on your device with no account sign-in and no server uploads.</li>
+        <li><strong>How do I recover a deleted entry?</strong> Open <em>Profile → Data Management → Recently Deleted</em>. Deleted entries remain recoverable for 30 days.</li>
+        <li><strong>How do I save a Polaroid?</strong> Open <em>Studio → Polaroid Wall</em>, tap any photo (pinch or use the top-right menu to switch between 2, 3, or 6 columns), customize the paper style and caption, and tap <em>Save</em>.</li>
+        <li><strong>How do I change language or units?</strong> Go to <em>Profile → Language</em> or <em>Profile → Date &amp; Units</em> to switch between English / Simplified Chinese, currency, and kg / lb.</li>
+      </ul>
+      <p style="margin-top: 16px;">Need help or have feedback? Reach out anytime:</p>
+      <a class="btn" href="mailto:920038773@qq.com?subject=Poipoilog%20Support">Email 920038773@qq.com</a>
+      <a class="btn secondary" href="./privacy.html">Read Privacy Policy</a>
+    </section>
+
+    <footer>
+      © 2026 Ruifeng Jiang · Poipoilog
+    </footer>
+  </div>
+</body>
+</html>
